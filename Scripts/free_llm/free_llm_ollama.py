@@ -7,10 +7,10 @@ load_dotenv()
 
 api_key = os.getenv("OLLAMA_TOKEN")
 
-# endpoint = "https://ollama.com/v1"
-endpoint = "http://localhost:11434/v1/"
+endpoint = "https://ollama.com/v1"
+# endpoint = "http://localhost:11434/v1/"
 # model = "gpt-oss:120b-cloud"
-model = "glm-4.7-flash"
+model = "gpt-oss:20b-cloud"
 
 client = OpenAI(
     base_url=endpoint,
@@ -21,7 +21,7 @@ response = client.chat.completions.create(
     messages=[
         {
             "role": "user",
-            "content": "Кто ты?",
+            "content": "Кто ты? Каковы твои возможности?",
         },
     ],
     model=model,

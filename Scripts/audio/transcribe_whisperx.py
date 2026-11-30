@@ -10,7 +10,7 @@ AUDIO_PATH = (
     input("Введите путь до аудио файла: ").strip().replace('"', "")
 )  # Путь к аудиофайлу
 MODEL_NAME = "large-v3"  # Размер модели Whisper: tiny, base, small, medium, large, large-v2, large-v3
-LANGUAGE = "ru"  # Язык (например "ru", "en"). None — автоопределение.
+LANGUAGE = "en"  # Язык (например "ru", "en"). None — автоопределение.
 COMPUTE_TYPE = "auto"  # "auto", "float16", "float32", "int8"
 OUTPUT_DIR = "./data/transcribtions"  # Директория для сохранения JSON и SRT. None — только консоль.
 BATCH_SIZE = 16  # Размер батча для транскрипции
